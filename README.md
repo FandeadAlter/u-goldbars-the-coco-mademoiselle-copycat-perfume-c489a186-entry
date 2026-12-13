@@ -16,7 +16,7 @@ concept beat eleven other angles: [CONCEPTS.md](CONCEPTS.md).
 ## Run it
 
 ```sh
-python3 perfume.py        # print the 10 ml recipe
+python3 main.py           # print the full recipe
 python3 perfume.py 30     # scale it to a 30 ml bottle
 python3 test_perfume.py   # verify notes, order, and safe dilution
 ```
